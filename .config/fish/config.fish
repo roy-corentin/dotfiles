@@ -161,5 +161,6 @@ if status is-interactive
     set -gx FZF_ALT_C_OPTS "--preview 'eza --tree --color=always {} | head -200'"
 end
 
+source "$HOME/.secret"
 # ~/.secret may contain Zsh-only syntax, so do not source it directly here.
 # Put Fish-compatible secrets in ~/.config/fish/conf.d/secret.fish instead.
